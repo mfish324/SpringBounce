@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Spring Bounce</string>
+
+    <!-- Main Screen -->
+    <string name="instructions">Tilt your device to move the ball!\nDrag to reposition it.</string>
+
+    <!-- Error Messages -->
+    <string name="no_accelerometer_title">No Accelerometer Detected</string>
+    <string name="no_accelerometer_message">This device doesn\'t have an accelerometer sensor. The ball won\'t respond to device tilting, but you can still drag it around.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings">Settings</string>
+    <string name="physics_settings">Physics Settings</string>
+    <string name="gravity_multiplier">Gravity Multiplier</string>
+    <string name="damping_ratio">Damping Ratio</string>
+    <string name="stiffness">Stiffness</string>
+    <string name="ball_size">Ball Size</string>
+    <string name="reset_defaults">Reset to Defaults</string>
+    <string name="back">Back</string>
+
+    <!-- Physics Descriptions -->
+    <string name="damping_high_bounce">High Bounce</string>
+    <string name="damping_medium_bounce">Medium Bounce</string>
+    <string name="damping_low_bounce">Low Bounce</string>
+    <string name="damping_no_bounce">No Bounce</string>
+
+    <string name="stiffness_very_low">Very Low</string>
+    <string name="stiffness_low">Low</string>
+    <string name="stiffness_medium">Medium</string>
+    <string name="stiffness_high">High</string>
+</resources>
